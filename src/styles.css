@@ -1,0 +1,8 @@
+.board {
+  text-align: center;
+}
+
+.square {
+  width: 3rem;
+  height: 3rem;
+}
